@@ -1,0 +1,21 @@
+''' Faça um programa que tenha uma função chamada ficha(), que receba dois parâmentros opcionais:
+o nome de um jogador e quantos gols ele marcou.
+
+O programa deverá ser capaz de mostrar a ficha do jogador, mesmo que algum dado não tenha sido informado corretamente.'''
+
+def ficha():
+    
+    j = str(input('Nome do jogador: ')).strip()
+    g = input('Número de gols: ').strip()
+    
+    if j =='':
+        j = 'Desconhecido'
+    
+    if g.isnumeric():
+        g = int(g)
+    else:
+        g = 0
+
+    print(f'O jogador {j} fez {g} gol(s) no campeonato.')
+
+ficha()
